@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# runtime state
+inbox/
+kb_index.sqlite
+*.log
+nohup.out
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+kb_content/
