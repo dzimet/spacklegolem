@@ -89,3 +89,9 @@ needed), plus path-traversal, sanitizer, inbox, and token-budget checks.
 Budget knobs live in `.env` (see `.env.example`). Size `CONTEXT_TOKENS` to your
 model/context; the retriever drops chunks 4->2->0 then trims history on
 overflow rather than silently truncating.
+
+## License
+
+Copyright (c) 2026 David Zimet. All rights reserved — see [LICENSE](LICENSE).
+No redistribution or derivative works without written permission. An open-source
+license may be adopted for future releases.
